@@ -1,4 +1,4 @@
-<h1>Desafio de projeto do Felipão: Mario Kart.</h1>
+<h1>Desafio de projeto: Mario Kart.</h1>
 
   <table>
         <tr>
